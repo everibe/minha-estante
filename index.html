@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Minha Estante</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d6f69">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#hoje">Minha Estante</a>
+  <nav class="menu" aria-label="Telas">
+    <a href="#hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.500 5-2 9-2v-14c-4 0-7 .5-9 2zm0 0v14"/></svg>Hoje</a>
+    <a href="#estante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM8 7h4v13H8zM13.500 6.500l3.800-1 4 14.300-3.800 1z"/></svg>Estante</a>
+    <a href="#sorteio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.500c5 0 6 10 11 10H21M3 17h3.500c1.800 0 3-1.300 4-3M13.500 10c1-1.700 2.200-3 4-3H21M18.500 4.500 21 7l-2.500 2.500M18.500 14.500 21 17l-2.500 2.500"/></svg>Sorteio</a>
+    <a href="#metas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11h4v9M10 20V4h4v16M16 20v-6h4v6M2.500 20h19"/></svg>Metas</a>
+    <a href="#sugestoes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>Sugestões</a>
+  </nav>
+  <div class="acoes"><button class="bt" id="atualizar" type="button">Atualizar</button><a class="bt cheio" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1A9N6qbsbjCYtsM5030X3GNHcjLjVGoSZwm-neqZnVZo/edit#gid=1247469279">Planilha</a></div>
+</header>
+<div id="faixa" hidden></div>
+<main id="vista" tabindex="-1"><p class="carregando">Lendo sua planilha…</p></main>
+<dialog id="dlg" aria-labelledby="dlg-titulo"></dialog>
+<div id="aviso" role="status" aria-live="polite" hidden></div>
+<script src="calculos.js"></script>
+<script src="planilha.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
